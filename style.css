@@ -8,15 +8,7 @@ ul {
     display: flex;
     gap: 18px;
     justify-content: center;
-}
-
-
-@media (orientation: portrait) {
-    .MiddleBit {
-        flex-direction: column;
-        align-items: center;
-    }
-
+    padding-left: 0;
 }
 
 .MiddleBit {
@@ -31,9 +23,15 @@ ul {
     align-items: center;
 }
 
+.Text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
 
 .Pic img {
-    max-width:450px;
+    max-width: 450px;
     height: auto;
     flex: initial;
 }
@@ -44,6 +42,9 @@ body {
     justify-content: space-between;
     height: 100vh;
     padding: 15px;
+    box-sizing: border-box;
+    margin: 0px;
+    background-color: #E6D0AA;
 }
 
 .HeaderRight {
@@ -61,18 +62,52 @@ body {
 button {
     transition-duration: 0.4s;
     padding: 6px;
+    background-color: #E6D0AA;
+    border-style: outset;
+    border-color: #2D7FA7;
   }
   
 button:hover {
-    background-color: mediumpurple;
+    background-color: #CBDAEB;
 }
 
 button,h3,li,p {
     font-family: 'Courier New',Georgia, 'Times New Roman', Times, serif;
-    color: indigo;
+    color: #2D7FA7;
+}
+
+p {
+    padding: 15px;
 }
 
 a {
    text-decoration: none; 
-   color: mediumpurple;
+   color: #47672B;
 }
+
+@media (orientation: portrait) {
+    .MiddleBit {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Pic,.Text {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .Pic img {
+    max-width: 90vw;
+    height: 100%;
+    flex: initial;
+    }
+}
+
+/* dark green #323B24
+mid green #47672B
+ocean blue #2D7FA7
+sand #E6D0AA
+sky  blue #CBDAEB
+*/
